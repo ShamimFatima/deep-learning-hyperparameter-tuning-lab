@@ -1,0 +1,18 @@
+Lab 27: Hyperparameter Tuning in Deep Learning
+
+Learning Rate | Batch Size | Test Loss | Accuracy
+0.01          | 64         | 0.2093    | 93.87%
+0.001         | 16         | 0.2476    | 92.89%
+0.01          | 32         | 0.2637    | 92.60%
+0.001         | 32         | 0.2563    | 92.50%
+0.01          | 16         | 0.2902    | 92.24%
+0.001         | 64         | 0.2793    | 92.06%
+0.1           | 64         | 0.6376    | 83.35%
+0.1           | 32         | 1.2799    | 68.24%
+0.1           | 16         | 1.5454    | 40.65%
+
+Best learning rate: 0.01
+Best batch size: 64
+Best test loss: 0.2093
+Best test accuracy: 93.87%
+Total experiments: 9
